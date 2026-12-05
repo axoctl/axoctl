@@ -35,12 +35,10 @@ Proxmox on a small box at home, a self-hosted Git server, a NAS, local models on
 
 ### `$ git log --author=axoctl --oneline`
 
-Open-source contributions to tools I use every day:
+If a project I use needs a hand, I'd rather send a PR than complain —
+from German translations to small fixes in the tools I run every day.
 
-- [`stablyai/orca#57798`](https://github.com/stablyai/orca/pull/57798) — the German UI now
-  speaks one consistent voice: 35 strings moved from formal *"Sie"* to *"du"*. ✅ merged
-
-More to come. If a project I use needs a hand, I'd rather send a PR than complain.
+➡️ **[All my merged pull requests](https://github.com/search?q=author%3Aaxoctl+is%3Apr+is%3Amerged&type=pullrequests)**
 
 ### `$ cat ./happy-to-help-with.txt`
 
