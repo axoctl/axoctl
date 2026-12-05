@@ -1,25 +1,41 @@
-~~~text
-  \|/       \|/
- --(  o   o  )--   axoctl
-  /|\   v   /|\    regenerate. automate. harden.
-~~~
+<img src="assets/axolotl.svg" alt="ASCII axolotl axoctl, waving its gills — regenerate. automate. harden." width="520">
 
 Hi, I'm **axoctl** 👋 — a sysadmin turned AI software developer from NRW, Germany.
 I like tools that run on my own hardware, automation that doesn't surprise anyone,
 and leaving projects a little better than I found them.
 
-### `$ ls ~/now`
+### `$ ls ~/projects`
 
-- 🧪 **Local AI on Apple Silicon** — running models with oMLX and testing what a
-  small local model can really take off my plate.
-- 📚 **Local RAG** — asking questions of my own documents without them leaving the
-  machine. The test question: *"Which part of the runbook covers a failed hybrid join?"*
-- 🛠️ **Agent workflows** — many coding agents in parallel, with guardrails, reviews and
-  a human who decides what ships.
+Things I'm building in my own lab — mostly local, mostly about making AI agents useful *and* safe:
+
+- 🧭 **A local assistant for my agent fleet** — I often run several coding agents in parallel.
+  This assistant keeps an eye on all of them, tells me who's waiting for me, and runs entirely
+  on my own hardware: a small local model sorts what's important, speech stays on the machine.
+- 📏 **A benchmark for local models** — which local model should handle which kind of task?
+  Instead of gut feeling, a small harness replays realistic tasks on synthetic data and scores the
+  answers, so the default model per task type is a measured choice.
+- 📦 **A sandbox for third-party coding agents** — trying a new agent shouldn't mean trusting it
+  with everything. It lives in its own homelab container with a tagged VPN identity, a firewall
+  that only lets it reach what it needs, and its own Git account behind branch protection. It
+  proposes, I merge.
+- 📚 **Local RAG** — asking questions of my own documents without them leaving the machine.
+  The test question: *"Where did I write down how my NAS backups work?"*
+
+### `$ cat ~/.workflow`
+
+- Many agents in parallel, each in its own worktree — one human who decides what ships.
+- Every change gets a code review, then a security review, before anything is pushed.
+- If a script, a test or a linter can answer the question, it doesn't go to a model.
+- Data that shouldn't leave the machine doesn't: local models for that, cloud models for the rest.
+
+### `$ uname -a  # the homelab`
+
+Proxmox on a small box at home, a self-hosted Git server, a NAS, local models on Apple Silicon
+(oMLX) — and a lot of tinkering with how agents, containers and VPNs fit together.
 
 ### `$ git log --author=axoctl --oneline`
 
-Small, careful contributions to tools I use every day:
+Open-source contributions to tools I use every day:
 
 - [`stablyai/orca#57798`](https://github.com/stablyai/orca/pull/57798) — the German UI now
   speaks one consistent voice: 35 strings moved from formal *"Sie"* to *"du"*. ✅ merged
@@ -30,6 +46,7 @@ More to come. If a project I use needs a hand, I'd rather send a PR than complai
 
 - 🇩🇪 **German translations** — native speaker, happy to review or polish UI text.
 - 🖥️ **Local LLMs on a Mac** — setups, pitfalls, what's worth running locally.
+- 🤖 **Running coding agents safely** — sandboxes, review gates, keeping secrets out of prompts.
 - 🔐 **Sysadmin-minded hardening** — identity, endpoints, networks, and "what happens when this fails?"
 
 ### `$ ./say-hi.sh`

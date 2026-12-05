@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="523" height="86" viewBox="0 0 523 86" role="img" aria-labelledby="t">
+<title id="t">ASCII axolotl axoctl, waving its gills: regenerate. automate. harden.</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:16px;white-space:pre}.axo{fill:#e85d9e}.name{fill:#e85d9e;font-weight:700}.tag{fill:#768390}.f{animation-duration:6s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}@keyframes ka{0.0%{opacity:1}8.333%{opacity:0}16.667%{opacity:1}25.0%{opacity:0}33.333%{opacity:1}41.667%{opacity:0}50.0%{opacity:1}58.333%{opacity:0}66.667%{opacity:1}75.0%{opacity:0}83.333%{opacity:0}91.667%{opacity:0}100%{opacity:1}}.fa{animation-name:ka}@keyframes kb{0.0%{opacity:0}8.333%{opacity:1}16.667%{opacity:0}25.0%{opacity:1}33.333%{opacity:0}41.667%{opacity:1}50.0%{opacity:0}58.333%{opacity:0}66.667%{opacity:0}75.0%{opacity:1}83.333%{opacity:0}91.667%{opacity:1}100%{opacity:0}}.fb{animation-name:kb}@keyframes kc{0.0%{opacity:0}8.333%{opacity:0}16.667%{opacity:0}25.0%{opacity:0}33.333%{opacity:0}41.667%{opacity:0}50.0%{opacity:0}58.333%{opacity:1}66.667%{opacity:0}75.0%{opacity:0}83.333%{opacity:0}91.667%{opacity:0}100%{opacity:0}}.fc{animation-name:kc}@keyframes kd{0.0%{opacity:0}8.333%{opacity:0}16.667%{opacity:0}25.0%{opacity:0}33.333%{opacity:0}41.667%{opacity:0}50.0%{opacity:0}58.333%{opacity:0}66.667%{opacity:0}75.0%{opacity:0}83.333%{opacity:1}91.667%{opacity:0}100%{opacity:0}}.fd{animation-name:kd}@media (prefers-reduced-motion:reduce){.f{animation:none;opacity:0}.fa{opacity:1}}</style>
+<g class="f fa" >
+<text class="axo" x="12" y="32" xml:space="preserve">  \|/       \|/</text>
+<text class="axo" x="12" y="54" xml:space="preserve"> --(  o   o  )--</text>
+<text class="axo" x="12" y="76" xml:space="preserve">  /|\   v   /|\</text>
+</g>
+<g class="f fb">
+<text class="axo" x="12" y="32" xml:space="preserve">  /|\       /|\</text>
+<text class="axo" x="12" y="54" xml:space="preserve"> --(  o   o  )--</text>
+<text class="axo" x="12" y="76" xml:space="preserve">  \|/   v   \|/</text>
+</g>
+<g class="f fc">
+<text class="axo" x="12" y="32" xml:space="preserve">  \|/       \|/</text>
+<text class="axo" x="12" y="54" xml:space="preserve"> --(  -   -  )--</text>
+<text class="axo" x="12" y="76" xml:space="preserve">  /|\   v   /|\</text>
+</g>
+<g class="f fd">
+<text class="axo" x="12" y="32" xml:space="preserve">  /|\       /|\</text>
+<text class="axo" x="12" y="54" xml:space="preserve"> --(  o   o  )--</text>
+<text class="axo" x="12" y="76" xml:space="preserve">  \|/   o   \|/</text>
+</g>
+<text class="name" x="194.4" y="54">axoctl</text>
+<text class="tag" x="194.4" y="76">regenerate. automate. harden.</text>
+</svg>
