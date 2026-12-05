@@ -14,7 +14,7 @@ I used to keep IT running across 10+ sites. Now I build AI software. One questio
 
 **Asking questions of local documents**
 
-I’m exploring retrieval-augmented generation (RAG) with Ollama. A question I’d like a local assistant to answer is *“Which part of the runbook covers a failed hybrid join?”* The idea is to retrieve the relevant passage and give it to a locally hosted model, so the runbook stays on my own hardware.
+I’m exploring retrieval-augmented generation (RAG) with oMLX. A question I’d like a local assistant to answer is *“Which part of the runbook covers a failed hybrid join?”* The idea is to retrieve the relevant passage and give it to a locally hosted model, so the runbook stays on my own hardware.
 
 ### `$ history`
 
