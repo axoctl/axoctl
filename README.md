@@ -12,17 +12,16 @@
 ### `whoami`
 
 ```yaml
-role:        Regional Sysadmin
-domain:      Hybrid Identity · Endpoint Mgmt · Networking
+role:        AI Software Developer
+background:  Former multi-site sysadmin (10+ sites)
 location:    NRW, Germany
-sites:       10+
-stack:       Entra ID · AD · Intune · Meraki · NetBox
+interests:   Local LLMs · Retrieval-augmented generation (RAG)
 mindset:     Process over patchwork
 ```
 
 ---
 
-### `~/.config/focus`
+### `~/.config/sysadmin-background`
 
 - **Identity & Access** — Hybrid Join, Kerberos, Conditional Access, Graph API
 - **Endpoint Management** — Intune, Autopilot, MDM at scale
@@ -35,9 +34,9 @@ mindset:     Process over patchwork
 ### `cat /proc/now`
 
 ```diff
++ Local LLM hosting · RAG · Ollama · because data should stay home
 + Designing a three-pillar ITAM architecture (NetBox · GLPI · Jira)
 + Building Meraki ↔ NetBox sync in Python (strict unidirectional flow)
-+ Local LLM hosting · RAG · Ollama · because data should stay home
 ~ Walking the path toward ITIL & process ownership
 ```
 
